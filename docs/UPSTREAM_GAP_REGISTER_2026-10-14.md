@@ -76,14 +76,14 @@ The native build previously inherited a boilerplate `param.json` without the opt
 <!-- BEGIN AUTO-UPSTREAM-COMPARISON -->
 ### Automated comparison (daily + manual)
 
-Checked in UTC: **2026-12-04 05:56 UTC**. Changes are commits relative to pins, not proven missing fixes.
+Checked in UTC: **2026-12-05 14:19 UTC**. Changes are commits relative to pins, not proven missing fixes.
 This workflow never imports source patches, modifies dependencies, or reads console data.
 
 | Dependency | Source | Pinned revision | Ahead / behind | Status |
 |---|---|---|---:|---|
-| eden | [eden-emulator/mirror](https://github.com/eden-emulator/mirror) | 5f142c7926d0 | +209 / -0 | upstream ahead |
-| ffmpeg | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | c7b5f1537d9c | +6554 / -0 | upstream ahead |
-| fmt | [fmtlib/fmt](https://github.com/fmtlib/fmt) | 12.1.0 | +441 / -0 | upstream ahead |
+| eden | [eden-emulator/mirror](https://github.com/eden-emulator/mirror) | 5f142c7926d0 | +215 / -0 | upstream ahead |
+| ffmpeg | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | c7b5f1537d9c | +6606 / -0 | upstream ahead |
+| fmt | [fmtlib/fmt](https://github.com/fmtlib/fmt) | 12.1.0 | +448 / -0 | upstream ahead |
 | zbic | [kinnay/zbic](https://github.com/kinnay/zbic) | 11b08f271226 | +0 / -0 | identical |
 | compiler-rt | frozen archive / binary | — | — | not comparable |
 | pacbrew | frozen archive / binary | — | — | not comparable |
@@ -96,7 +96,7 @@ This workflow never imports source patches, modifies dependencies, or reads cons
 | encore-overrides | [niakw/encore-overrides](https://github.com/niakw/encore-overrides) | 4fdb329e732a | +17 / -0 | upstream ahead |
 | opengl-opengnm-psbc | [PS4-OpenGNM/opengnm-psbc](https://github.com/PS4-OpenGNM/opengnm-psbc) | a92a1228ea3a | +4 / -0 | upstream ahead |
 | opengl-opengnm | [PS4-OpenGNM/opengnm](https://github.com/PS4-OpenGNM/opengnm) | 4b295ca54c82 | +0 / -0 | identical |
-| opengl-spirv-headers | [KhronosGroup/SPIRV-Headers](https://github.com/KhronosGroup/SPIRV-Headers) | 0d25db97cb9b | +25 / -0 | upstream ahead |
+| opengl-spirv-headers | [KhronosGroup/SPIRV-Headers](https://github.com/KhronosGroup/SPIRV-Headers) | 0d25db97cb9b | +26 / -0 | upstream ahead |
 | opengl-vulkan-headers | [KhronosGroup/Vulkan-Headers](https://github.com/KhronosGroup/Vulkan-Headers) | b51f6b865c18 | +14 / -0 | upstream ahead |
 | opengl-imgui | [ocornut/imgui](https://github.com/ocornut/imgui) | f5befd2d29e6 | +1617 / -0 | upstream ahead |
 | opengl-nanovg | [memononen/nanovg](https://github.com/memononen/nanovg) | ce3bf745eb2d | +0 / -0 | identical |
@@ -242,6 +242,7 @@ These are upstream commit titles, not validated Encore integrations.
 - [2f88364fbce8](https://github.com/KhronosGroup/SPIRV-Headers/commit/2f88364fbce8) — fix enabling capability for generic pointer instructions (#633)
 - [f1fa5178eced](https://github.com/KhronosGroup/SPIRV-Headers/commit/f1fa5178eced) — fix TaskPayloadWorkgroupEXT storage class version (#636)
 - [86f980c731e6](https://github.com/KhronosGroup/SPIRV-Headers/commit/86f980c731e6) — clean up SPV_INTEL_memory_access_aliasing (#637)
+- [fb7d5ab23313](https://github.com/KhronosGroup/SPIRV-Headers/commit/fb7d5ab23313) — Add support for SPV_EXT_shader_early_and_late_fragment_tests (#658)
 
 **opengl-vulkan-headers**
 - [3c65a01745e4](https://github.com/KhronosGroup/Vulkan-Headers/commit/3c65a01745e4) — Add vulkan_ubm.h to build.gn
