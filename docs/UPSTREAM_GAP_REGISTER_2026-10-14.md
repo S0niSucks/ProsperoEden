@@ -76,14 +76,14 @@ The native build previously inherited a boilerplate `param.json` without the opt
 <!-- BEGIN AUTO-UPSTREAM-COMPARISON -->
 ### Automated comparison (daily + manual)
 
-Checked in UTC: **2026-12-10 20:50 UTC**. Changes are commits relative to pins, not proven missing fixes.
+Checked in UTC: **2026-12-11 21:56 UTC**. Changes are commits relative to pins, not proven missing fixes.
 This workflow never imports source patches, modifies dependencies, or reads console data.
 
 | Dependency | Source | Pinned revision | Ahead / behind | Status |
 |---|---|---|---:|---|
-| eden | [eden-emulator/mirror](https://github.com/eden-emulator/mirror) | 5f142c7926d0 | +233 / -0 | upstream ahead |
-| ffmpeg | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | c7b5f1537d9c | +6863 / -0 | upstream ahead |
-| fmt | [fmtlib/fmt](https://github.com/fmtlib/fmt) | 12.1.0 | +465 / -0 | upstream ahead |
+| eden | [eden-emulator/mirror](https://github.com/eden-emulator/mirror) | 5f142c7926d0 | +241 / -0 | upstream ahead |
+| ffmpeg | [FFmpeg/FFmpeg](https://github.com/FFmpeg/FFmpeg) | c7b5f1537d9c | +6960 / -0 | upstream ahead |
+| fmt | [fmtlib/fmt](https://github.com/fmtlib/fmt) | 12.1.0 | +470 / -0 | upstream ahead |
 | zbic | [kinnay/zbic](https://github.com/kinnay/zbic) | 11b08f271226 | +0 / -0 | identical |
 | compiler-rt | frozen archive / binary | — | — | not comparable |
 | pacbrew | frozen archive / binary | — | — | not comparable |
@@ -97,10 +97,10 @@ This workflow never imports source patches, modifies dependencies, or reads cons
 | opengl-opengnm-psbc | [PS4-OpenGNM/opengnm-psbc](https://github.com/PS4-OpenGNM/opengnm-psbc) | a92a1228ea3a | +4 / -0 | upstream ahead |
 | opengl-opengnm | [PS4-OpenGNM/opengnm](https://github.com/PS4-OpenGNM/opengnm) | 4b295ca54c82 | +0 / -0 | identical |
 | opengl-spirv-headers | [KhronosGroup/SPIRV-Headers](https://github.com/KhronosGroup/SPIRV-Headers) | 0d25db97cb9b | +28 / -0 | upstream ahead |
-| opengl-vulkan-headers | [KhronosGroup/Vulkan-Headers](https://github.com/KhronosGroup/Vulkan-Headers) | b51f6b865c18 | +23 / -0 | upstream ahead |
-| opengl-imgui | [ocornut/imgui](https://github.com/ocornut/imgui) | f5befd2d29e6 | +1628 / -0 | upstream ahead |
+| opengl-vulkan-headers | [KhronosGroup/Vulkan-Headers](https://github.com/KhronosGroup/Vulkan-Headers) | b51f6b865c18 | +24 / -0 | upstream ahead |
+| opengl-imgui | [ocornut/imgui](https://github.com/ocornut/imgui) | f5befd2d29e6 | +1631 / -0 | upstream ahead |
 | opengl-nanovg | [memononen/nanovg](https://github.com/memononen/nanovg) | ce3bf745eb2d | +0 / -0 | identical |
-| opengl-sokol | [floooh/sokol](https://github.com/floooh/sokol) | 48c85905aeaa | +500 / -0 | upstream ahead |
+| opengl-sokol | [floooh/sokol](https://github.com/floooh/sokol) | 48c85905aeaa | +505 / -0 | upstream ahead |
 | opengl-native-boilerplate | [blackbearreloaded/ps5-native-app-boilerplate](https://github.com/blackbearreloaded/ps5-native-app-boilerplate) | 4f531c4b517f | — | repository unavailable |
 | opengl-mesa-26-2 | frozen archive / binary | — | — | not comparable |
 
@@ -246,7 +246,6 @@ These are upstream commit titles, not validated Encore integrations.
 - [7944ae812232](https://github.com/KhronosGroup/SPIRV-Headers/commit/7944ae812232) — assign OpReadClockKHR to the Miscellaneous instruction class (#655)
 
 **opengl-vulkan-headers**
-- [b26454f3ccd6](https://github.com/KhronosGroup/Vulkan-Headers/commit/b26454f3ccd6) — Fix typos in comments
 - [d277a0a3cda9](https://github.com/KhronosGroup/Vulkan-Headers/commit/d277a0a3cda9) — Update for Vulkan-Docs 1.4.369
 - [ca4ece439712](https://github.com/KhronosGroup/Vulkan-Headers/commit/ca4ece439712) — Update for Vulkan-Docs 1.4.370
 - [3803dad5f358](https://github.com/KhronosGroup/Vulkan-Headers/commit/3803dad5f358) — Require CMake 4.5 for the Vulkan-Hpp C++ named modules
@@ -254,6 +253,7 @@ These are upstream commit titles, not validated Encore integrations.
 - [cae1952fb0ca](https://github.com/KhronosGroup/Vulkan-Headers/commit/cae1952fb0ca) — Build the Vulkan-Hpp module objects as position-independent code
 - [040abd4bd149](https://github.com/KhronosGroup/Vulkan-Headers/commit/040abd4bd149) — fixup! Forward the module toolchain to the integration tests
 - [73622037ccd8](https://github.com/KhronosGroup/Vulkan-Headers/commit/73622037ccd8) — fixup! Re-enable the C++ named module CI jobs with CMake 4.5
+- [27673755cc88](https://github.com/KhronosGroup/Vulkan-Headers/commit/27673755cc88) — Update for Vulkan-Docs 1.4.371
 
 **opengl-imgui** (history excerpt; some commits omitted)
 - [1387d356aab8](https://github.com/ocornut/imgui/commit/1387d356aab8) — stb_textedit: subsequent fixes for next/prev word impl (not used by imgui) + PageUp/Home/End (no side effect but mo
